@@ -44,7 +44,6 @@ a:focus {
 
 .back-to-top {
     position: fixed;
-    display: none;
     background: #EC7F23;
     color: #121518;
     width: 44px;
@@ -56,6 +55,16 @@ a:focus {
     bottom: 15px;
     transition: background 0.5s;
     z-index: 9;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
 }
 
 .back-to-top:hover {
